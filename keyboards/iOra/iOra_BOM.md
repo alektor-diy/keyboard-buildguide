@@ -4,30 +4,32 @@ iOraの組み立て、および使用に必要な部品の一覧です。
 
 ## 通常キットに同梱されている部品
 
-| 部品         | 仕様・規格       |        数量 | 購入先                                                             | 備考            |
-| ---------- | ----------- | --------: | --------------------------------------------------------------- | ------------- |
-| PCB基板      |             | 左右各1枚、計2枚 |                                                                 | ケースへ仮固定されています |
-| トラックボール基板  |             |        2枚 |                                                                 | ケースへ仮固定されています |
-| M2インサートナット | M2 / 長さ3mm  |       16個 | [ヒロスギネット](https://www.hirosugi-net.co.jp/shop/g/g27912/)        | ケースへ熱圧入済みです   |
-| M2低頭ネジ     | M2 / 長さ3mm  |       16個 | [ウィルコ（FX-0230EB）](https://wilco.jp/products/F/FX-EB.html#page3) | ケースへ仮固定されています |
-| ケース        | 3Dプリンター製    |        1式 |                                                                 |               |
-| 電源スイッチ     | SS-12D00G3  |        2個 | [秋月電子](https://akizukidenshi.com/catalog/g/g115707/)            |               |
-| 電池ボックス     | BH-311-1A   |        2個 | [秋月電子](https://akizukidenshi.com/catalog/g/g100221/)            |               |
-| マグネット      | 直径3mm/厚さ2mm |        8個 | [Amazon](https://amzn.asia/d/0cfBIFEs)                          | トラックボールケース固定用 |
+| 部品         | 仕様・規格       |        数量 | 購入先                                                             | 備考                             |
+| ---------- | ----------- | --------: | --------------------------------------------------------------- | ------------------------------ |
+| PCB基板      |             | 左右各1枚、計2枚 |                                                                 | ケースへ仮固定されています                  |
+| トラックボール基板  |             |        2枚 |                                                                 | ケースへ仮固定されています                  |
+| M2インサートナット | M2 / 長さ3mm  |       16個 | [ヒロスギネット](https://www.hirosugi-net.co.jp/shop/g/g27912/)        | ケースへ熱圧入済みです                    |
+| M2低頭ネジ（短）  | M2 / 長さ3mm  |        8個 | [ウィルコ（FX-0230EB）](https://wilco.jp/products/F/FX-EB.html#page3) | PCB基板固定用/ケースへ仮固定されています         |
+| M2低頭ネジ（長）  | M2 / 長さ4mm  |        8個 | [ウィルコ（FX-0240EB）](https://wilco.jp/products/F/FX-EB.html#page3) | トラックボール基板固定用/ケースへ仮固定されています     |
+| ケース        | 3Dプリンター製    |        1式 |                                                                 | 3Dプリンター製                       |
+| 電源スイッチ     | SS-12D00G3  |        2個 | [秋月電子](https://akizukidenshi.com/catalog/g/g115707/)            |                                |
+| 電池ボックス     | BH-311-1A   |        2個 | [秋月電子](https://akizukidenshi.com/catalog/g/g100221/)            |                                |
+| マグネット      | 直径3mm/厚さ2mm |       12個 | [Amazon](https://amzn.asia/d/0cfBIFEs)                          | トラックボールケース、電池ケース固定用/ケースへ圧入済みです |
 
 ## ご自身で用意が必要な部品
 購入先は参考情報です。  
 ### 組み立て時に必要な部品
 
-| 部品          | 仕様・規格              |  数量 | 購入先                                                                                                                                                      | 備考                                                        |
-| ----------- | ------------------ | --: | -------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| スイッチソケット    | Kailh Choc用        | 48個 | [TALPKEYBOARD](https://shop.talpkeyboard.com/products/choc-kailh-pcbsocket-10) / [遊舎工房](https://shop.yushakobo.jp/products/a01ps?variant=37665172553889) |                                                           |
-| マイコン        | Xiao nrf52840 Plus |  2個 | [遊舎工房](https://shop.yushakobo.jp/collections/controllerboard/products/10946)                                                                             | 左右各1個                                                     |
-| トラックボールセンサー | PMW3610            |  2個 | [TALPKEYBOARD](https://shop.talpkeyboard.com/products/pmw3610dm-sudu-lm18-lsi)                                                                           |                                                           |
-| ベアリング       | 内径1.5mm/外径4mm/幅2mm |  6個 | [Amazon](https://amzn.asia/d/01TA2JNC)                                                                                                                   | トラックボール用                                                  |
-| M1.4ネジ      | M1.4/長さ4mm         |  6個 | [Amazon](https://amzn.asia/d/03WxGTPB)                                                                                                                   | ベアリング固定用                                                  |
-| ゴム足         | 任意のサイズ             |     | [Amazon](https://amzn.asia/d/07QkCnMq)                                                                                                                   | ケース底面滑り止め用に任意で取り付けしてください                                  |
-| 両面テープ       | 任意                 |     |                                                                                                                                                          | 電池ボックスをケースに取り付ける際に使用します。プラスチック同士の貼り付けが可能な少し厚めのタイプがオススメです。 |
+| 部品          | 仕様・規格                      |  数量 | 購入先                                                                                                                                                      | 備考                                                        |
+| ----------- | -------------------------- | --: | -------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| スイッチソケット    | Kailh Choc用                | 48個 | [TALPKEYBOARD](https://shop.talpkeyboard.com/products/choc-kailh-pcbsocket-10) / [遊舎工房](https://shop.yushakobo.jp/products/a01ps?variant=37665172553889) |                                                           |
+| マイコン        | Xiao nrf52840 Plus         |  2個 | [遊舎工房](https://shop.yushakobo.jp/collections/controllerboard/products/10946)                                                                             | 左右各1個                                                     |
+| トラックボールセンサー | PMW3610                    |  2個 | [TALPKEYBOARD](https://shop.talpkeyboard.com/products/pmw3610dm-sudu-lm18-lsi)                                                                           |                                                           |
+| ベアリング       | 内径1.5mm/外径4mm/幅2mm         |  6個 | [Amazon](https://amzn.asia/d/01TA2JNC)                                                                                                                   | トラックボール用                                                  |
+| M1.4ネジ      | M1.4/長さ4mm                 |  6個 | [Amazon](https://amzn.asia/d/03WxGTPB)                                                                                                                   | ベアリング固定用                                                  |
+| FFCケーブル     | 0.5mmピッチ/8ピン/Aタイプ/長さ50mm程度 |  2本 | [Amazon](https://amzn.asia/d/092jp6xU)                                                                                                                   |                                                           |
+| ゴム足         | 任意のサイズ                     |     | [Amazon](https://amzn.asia/d/07QkCnMq)                                                                                                                   | ケース底面滑り止め用に任意で取り付けしてください                                  |
+| 両面テープ       | 任意                         |     |                                                                                                                                                          | 電池ボックスをケースに取り付ける際に使用します。プラスチック同士の貼り付けが可能な少し厚めのタイプがオススメです。 |
 
 ### 使用に必要なもの
 
