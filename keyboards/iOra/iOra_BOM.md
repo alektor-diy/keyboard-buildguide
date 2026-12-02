@@ -10,7 +10,7 @@ iOraの組み立て、および使用に必要な部品の一覧です。
 | トラックボール基板  |             |        2枚 |                                                                 | ケースへ仮固定されています                  |
 | M2インサートナット | M2 / 長さ3mm  |       16個 | [ヒロスギネット](https://www.hirosugi-net.co.jp/shop/g/g27912/)        | ケースへ熱圧入済みです                    |
 | M2低頭ネジ（短）  | M2 / 長さ3mm  |        8個 | [ウィルコ（FX-0230EB）](https://wilco.jp/products/F/FX-EB.html#page3) | PCB基板固定用/ケースへ仮固定されています         |
-| M2低頭ネジ（長）  | M2 / 長さ4mm  |        8個 | [ウィルコ（FX-0240EB）](https://wilco.jp/products/F/FX-EB.html#page3) | トラックボール基板固定用/ケースへ仮固定されています     |
+| M2低頭ネジ（長）  | M2 / 長さ5mm  |        8個 | [ウィルコ（FX-0250EB）](https://wilco.jp/products/F/FX-EB.html#page3) | トラックボール基板固定用/ケースへ仮固定されています     |
 | ケース        | 3Dプリンター製    |        1式 |                                                                 | 3Dプリンター製                       |
 | 電源スイッチ     | SS-12D00G3  |        2個 | [秋月電子](https://akizukidenshi.com/catalog/g/g115707/)            |                                |
 | 電池ボックス     | BH-311-1A   |        2個 | [秋月電子](https://akizukidenshi.com/catalog/g/g100221/)            |                                |
