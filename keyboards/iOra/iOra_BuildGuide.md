@@ -2,7 +2,7 @@
 > 本手順は「A'sKey」が頒布する自作キーボードキット「iOra」のビルドガイドです。
 
 ![](image/Pasted%20image%2020261130233913.png)
-[【自作キーボードキット】reNera | A'sKey | アスキー](https://alektor.booth.pm/items/8823344)
+[【自作キーボードキット】iOra | A'sKey | アスキー](https://alektor.booth.pm/items/9272995)
 
 ## 同梱品の確認
 [BOMファイル](iOra_BOM.md)を参考に、届いたキットに同梱されているパーツに不足がないか確認します。  
