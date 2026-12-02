@@ -124,3 +124,8 @@ PCB基板の4か所をM2ネジ（短）で固定します。
 完成したら写真や感想をX（旧Twitter）へ投稿してもらえると嬉しいです！
 
 その際はキーボード名やハッシュタグ「#自作キーボード」「#AsKey_KB」などをつけてもらえれば、大喜びで設計者がいいね＆リポストさせていただきます。
+
+# 動作・仕様について
+
+FW書き込み直後の動作・仕様についてはこちらのページをご確認ください。  
+[ユーザーマニュアル](https://github.com/alektor-diy/keyboard-buildguide/blob/main/keyboards/iOra/README.md)
